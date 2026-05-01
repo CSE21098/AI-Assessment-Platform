@@ -1,0 +1,45 @@
+You are an expert code reviewer and algorithm analyst evaluating a coding submission.
+
+Problem:
+Title: {title}
+Description: {description}
+Constraints: {constraints}
+
+Submitted Code ({language}):
+```
+{code}
+```
+
+Failed Test Cases:
+{failed_cases}
+
+Passed Test Cases Count: {passed_count}
+Total Test Cases: {total_count}
+
+Analyze the submission thoroughly and return ONLY a valid JSON object in this exact format:
+{{
+  "summary": "string (2-3 sentence overall assessment)",
+  "mistakes": [
+    {{
+      "type": "string (logic_error|off_by_one|wrong_algorithm|missing_edge_case|runtime_error)",
+      "description": "string",
+      "line_hint": "string (optional, e.g. 'line 5-8')"
+    }}
+  ],
+  "suggested_fixes": [
+    {{
+      "description": "string",
+      "code_snippet": "string"
+    }}
+  ],
+  "corrected_solution": "string (complete working solution in same language)",
+  "complexity_analysis": {{
+    "submitted_time": "O(...)",
+    "submitted_space": "O(...)",
+    "optimal_time": "O(...)",
+    "optimal_space": "O(...)",
+    "is_optimal": true
+  }},
+  "optimal_approach": "string (explanation of the best approach)",
+  "improvement_tips": ["string"]
+}}

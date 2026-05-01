@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+venv/
+.venv/
+
+# Env
+.env
+.env.production
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Node
+node_modules/
+.next/
+frontend/.env.local
+
+# Docker
+*.tar
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

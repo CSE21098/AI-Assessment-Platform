@@ -1,0 +1,15 @@
+Generate test cases for this coding problem as a JSON object.
+
+Title: {title}
+Description: {description}
+Constraints: {constraints}
+
+Rules:
+- All "input" and "expected_output" values MUST be plain strings
+- Multiple parameters: newline-separated e.g. "1 2 3\n5"
+- Arrays: space-separated e.g. "3 1 4 1 5"
+- Keep inputs short (under 20 chars each)
+- No markdown, no explanation, output JSON only
+
+Return exactly this structure with 2 sample, 2 hidden, 1 edge, 1 large case:
+{{"sample_cases":[{{"input":"...","expected_output":"...","case_type":"normal"}},{{"input":"...","expected_output":"...","case_type":"normal"}}],"hidden_cases":[{{"input":"...","expected_output":"...","case_type":"normal"}},{{"input":"...","expected_output":"...","case_type":"normal"}}],"edge_cases":[{{"input":"...","expected_output":"...","case_type":"edge"}}],"large_cases":[{{"input":"...","expected_output":"...","case_type":"large"}}]}}

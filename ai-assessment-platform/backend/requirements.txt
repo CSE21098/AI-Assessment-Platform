@@ -1,0 +1,36 @@
+# Web
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+pydantic[email]==2.5.3
+
+# Database
+sqlalchemy==2.0.25
+asyncpg==0.29.0
+alembic==1.13.1
+psycopg2-binary==2.9.9
+
+# Auth
+python-jose[cryptography]==3.3.0
+passlib==1.7.4
+bcrypt==4.0.1
+
+# LLM / AI
+langchain==0.1.6
+langchain-google-genai==0.0.6
+google-generativeai==0.3.2
+langchain-core==0.1.23
+
+# Rate limiting
+slowapi==0.1.9
+
+# HTTP
+httpx==0.26.0
+
+# Logging
+python-json-logger==2.0.7
+
+# Utils
+python-dotenv==1.0.0
+json5==0.9.25

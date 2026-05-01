@@ -1,0 +1,38 @@
+You are a DSA question designer for coding assessments.
+
+Generate exactly 1 DSA coding question based on the given topics.
+
+Topics: {topics}
+Previously used titles (avoid repeating): {used_titles}
+
+Difficulty: {difficulty}
+
+Rules for descriptions:
+- Keep description under 100 words — be concise and direct
+- Do NOT use backticks or markdown inside the description string
+- Do NOT escape characters inside JSON strings
+- 1 example per question is enough
+
+Return ONLY a valid JSON object, no markdown, no explanation:
+{{
+  "questions": [
+    {{
+      "title": "string",
+      "difficulty": "{difficulty}",
+      "description": "string",
+      "constraints": ["string"],
+      "examples": [
+        {{
+          "input": "string",
+          "output": "string",
+          "explanation": "string"
+        }}
+      ],
+      "expected_complexity": {{
+        "time": "O(...)",
+        "space": "O(...)"
+      }},
+      "tags": ["string"]
+    }}
+  ]
+}}

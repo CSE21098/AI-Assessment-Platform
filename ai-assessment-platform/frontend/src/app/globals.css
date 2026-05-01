@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ── Theme variables ───────────────────────────────────────────────────────── */
+:root {
+  --surface:        #f1f5f9;
+  --surface-card:   #ffffff;
+  --surface-border: #e2e8f0;
+  --surface-muted:  #94a3b8;
+  --text-base:      #0f172a;
+  --text-muted:     #475569;
+}
+
+.dark {
+  --surface:        #0f172a;
+  --surface-card:   #1e293b;
+  --surface-border: #334155;
+  --surface-muted:  #475569;
+  --text-base:      #f1f5f9;
+  --text-muted:     #94a3b8;
+}
+
+@layer base {
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-surface font-sans antialiased;
+    color: var(--text-base);
+    min-height: 100vh;
+    transition: background-color 0.2s, color 0.2s;
+  }
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { @apply bg-surface; }
+  ::-webkit-scrollbar-thumb { @apply bg-surface-border rounded-full; }
+}
+
+@layer components {
+  .card {
+    @apply bg-surface-card border border-surface-border rounded-xl shadow-card;
+  }
+  .btn-primary {
+    @apply bg-brand-600 hover:bg-brand-700 text-white font-medium px-4 py-2 rounded-lg
+           transition-colors duration-150 disabled:opacity-50 disabled:cursor-not-allowed
+           focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2 focus:ring-offset-surface;
+  }
+  .btn-secondary {
+    @apply bg-surface-card hover:bg-surface-border font-medium px-4 py-2 rounded-lg
+           border border-surface-border transition-colors duration-150
+           focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2 focus:ring-offset-surface;
+    color: var(--text-base);
+  }
+  .btn-danger {
+    @apply bg-red-600/20 hover:bg-red-600/30 text-red-400 font-medium px-4 py-2 rounded-lg
+           border border-red-500/30 transition-colors duration-150;
+  }
+  .input {
+    @apply w-full bg-surface border border-surface-border rounded-lg px-3 py-2
+           focus:outline-none focus:ring-2 focus:ring-brand-500
+           focus:border-transparent transition-all duration-150;
+    color: var(--text-base);
+  }
+  .input::placeholder { color: var(--surface-muted); }
+  .badge {
+    @apply inline-flex items-center px-2 py-0.5 rounded-md text-xs font-medium;
+  }
+  .tag {
+    @apply badge bg-brand-500/20 border border-brand-500/30;
+    color: #4338ca;
+  }
+  .dark .tag {
+    color: #e0e7ff;
+  }
+}
